@@ -2,6 +2,8 @@
 
 # Mintaqaviy markaz
 
+📖 **Batafsil maqola (o'zbekcha):** [Mintaqaviy markaz: tinglovchi hujjatlari uchun boshqaruv tizimi](https://blog.abdusoft.uz/mintaqaviy-markaz-boshqaruv-tizimi)
+
 Samarqand davlat universiteti huzuridagi malaka oshirish mintaqaviy markazi uchun boshqaruv tizimi: xodimlar, rollar, vazifalar va tinglovchilar hujjatlari.
 
 ![Node](https://img.shields.io/badge/Node.js-Express%204-339933?logo=node.js&logoColor=white)
